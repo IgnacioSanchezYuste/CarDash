@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CarDash</string>
+    <string name="notification_listener_label">CarDash (música y navegación)</string>
+
+    <!-- Barra inferior -->
+    <string name="tab_home">Inicio</string>
+    <string name="tab_music">Música</string>
+    <string name="tab_phone">Teléfono</string>
+    <string name="tab_assistant">Asistente</string>
+
+    <!-- Cabecera -->
+    <string name="battery_percent">%1$d %%</string>
+    <string name="battery_charging">Cargando</string>
+    <string name="battery_unknown">Batería</string>
+
+    <!-- Multimedia -->
+    <string name="media_play">Reproducir</string>
+    <string name="media_pause">Pausa</string>
+    <string name="media_next">Siguiente</string>
+    <string name="media_previous">Anterior</string>
+    <string name="media_artwork">Carátula</string>
+    <string name="media_no_session_title">No suena nada</string>
+    <string name="media_no_session_body">Abre Spotify, YouTube Music u otro reproductor y aparecerá aquí.</string>
+    <string name="media_no_permission_title">Música desactivada</string>
+    <string name="media_no_permission_body">CarDash necesita acceso a notificaciones para ver y controlar lo que suena.</string>
+    <string name="media_live">En directo</string>
+    <string name="grant_access">Dar permiso</string>
+
+    <!-- Navegación -->
+    <string name="nav_maneuver">Maniobra</string>
+    <string name="nav_idle_title">Sin navegación activa</string>
+    <string name="nav_idle_body">Inicia una ruta en Google Maps y el próximo giro aparecerá aquí.</string>
+    <string name="open_maps_split">Abrir Maps en pantalla dividida</string>
+
+    <!-- Avisos de pantalla dividida -->
+    <string name="restore_view">Restaurar vista</string>
+    <string name="dismiss">Cerrar aviso</string>
+    <string name="notice_split_not_applied">Tu móvil abrió Maps a pantalla completa. Si vuelve a pasar: abre Recientes, mantén pulsado el icono de CarDash y elige «Pantalla dividida».</string>
+    <string name="notice_split_closed">Se ha cerrado la pantalla dividida.</string>
+    <string name="notice_maps_not_installed">Google Maps no está instalado o está desactivado.</string>
+    <string name="notice_app_unavailable">No hay ninguna app en el móvil para esta acción.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Un permiso y listo</string>
+    <string name="onboarding_intro">CarDash necesita acceso a notificaciones para:</string>
+    <string name="onboarding_reason_media">Ver y controlar lo que suena (Spotify, YouTube Music…)</string>
+    <string name="onboarding_reason_nav">Mostrar el próximo giro de Google Maps</string>
+    <string name="onboarding_reason_privacy">Lo que lee de las notificaciones no sale del móvil</string>
+    <string name="onboarding_steps">En Ajustes, activa CarDash.</string>
+    <string name="onboarding_open_settings">Abrir ajustes</string>
+    <string name="onboarding_restricted_hint">¿Aparece como «ajuste restringido»? Info de la app → ⋮ → Permitir ajustes restringidos.</string>
+    <string name="onboarding_app_info">Info de la app</string>
+    <string name="onboarding_later">Ahora no</string>
+
+    <!-- Spotify (App Remote) -->
+    <string name="tab_library">Spotify</string>
+    <string name="back">Atrás</string>
+    <string name="retry">Reintentar</string>
+    <string name="spotify_needs_authorization">Conecta CarDash con tu cuenta de Spotify para elegir playlists y añadir canciones a la cola sin salir de aquí. Solo hay que hacerlo una vez.</string>
+    <string name="spotify_authorize">Conectar con Spotify</string>
+    <string name="spotify_not_installed">Instala Spotify para explorar tu música desde CarDash.</string>
+    <string name="spotify_connecting">Conectando con Spotify…</string>
+    <string name="spotify_not_logged_in">Inicia sesión en la app de Spotify y vuelve a intentarlo.</string>
+    <string name="spotify_offline">Spotify está en modo sin conexión.</string>
+    <string name="spotify_unsupported">Tu versión de Spotify no permite el control remoto. Actualízala.</string>
+    <string name="spotify_failed">No se ha podido conectar con Spotify.</string>
+    <string name="spotify_loading">Cargando…</string>
+    <string name="spotify_load_failed">Spotify no ha devuelto nada. ¿Hay conexión?</string>
+    <string name="spotify_load_more">Cargar más</string>
+    <string name="spotify_play_all">Reproducir</string>
+    <string name="spotify_add_to_queue">Añadir a la cola</string>
+    <string name="spotify_msg_playing">Reproduciendo</string>
+    <string name="spotify_msg_queued">Añadida a la cola</string>
+    <string name="spotify_msg_failed">Spotify no lo ha aceptado</string>
+    <string name="spotify_browse">Explorar Spotify</string>
+    <string name="spotify_now_playing">Volver al reproductor</string>
+
+    <!-- Coche y ajustes -->
+    <string name="tab_car">Coche</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="channel_car">Coche conectado</string>
+    <string name="car_connected_title">Coche conectado</string>
+    <string name="car_connected_body">Toca para abrir CarDash con Maps.</string>
+    <string name="settings_group_car">Coche</string>
+    <string name="settings_car_none">Ningún coche elegido</string>
+    <string name="settings_car_hint">Elige el Bluetooth de tu coche: CarDash se abrirá sola al conectarlo.</string>
+    <string name="settings_car_failed">No se pudo abrir el selector de dispositivos. Comprueba que el Bluetooth está encendido.</string>
+    <string name="settings_car_choose">Elegir</string>
+    <string name="settings_auto_launch">Abrir al conectar el coche</string>
+    <string name="settings_auto_launch_hint">Abre CarDash con Maps al lado.</string>
+    <string name="settings_close_on_disconnect">Cerrar al desconectar</string>
+    <string name="settings_close_on_disconnect_hint">Y guarda dónde has aparcado.</string>
+    <string name="settings_dnd">No molestar al conducir</string>
+    <string name="settings_dnd_hint">Solo suenan llamadas y mensajes prioritarios mientras el coche está conectado.</string>
+    <string name="settings_dnd_needs_access">Necesita permiso de acceso a No molestar (te llevamos a Ajustes).</string>
+    <string name="settings_group_screen">Pantalla</string>
+    <string name="settings_keep_screen_on">Mantener la pantalla encendida</string>
+    <string name="settings_keep_screen_on_hint">Mientras CarDash está visible.</string>
+    <string name="settings_night_mode">Modo noche</string>
+    <string name="settings_night_mode_hint">Colores atenuados para no deslumbrar. En automático, según la puesta de sol donde estés.</string>
+    <string name="night_auto">Automático</string>
+    <string name="night_always">Siempre</string>
+    <string name="night_never">Nunca</string>
+    <string name="settings_group_messages">Mensajes</string>
+    <string name="settings_read_aloud">Leer los mensajes en voz alta</string>
+    <string name="settings_read_aloud_hint">WhatsApp, Telegram, SMS… mientras conduces.</string>
+    <string name="settings_auto_reply">Respuesta automática</string>
+    <string name="settings_auto_reply_edit">Editar la respuesta automática</string>
+    <string name="settings_group_driving">Conducción</string>
+    <string name="settings_speed_limits">Límites de velocidad</string>
+    <string name="settings_speed_limits_hint">Consulta el límite de la vía en OpenStreetMap (envía tu posición a su servidor Overpass).</string>
+    <string name="settings_fuel_type">Combustible</string>
+    <string name="fuel_95">Gasolina 95</string>
+    <string name="fuel_98">Gasolina 98</string>
+    <string name="fuel_diesel">Diésel</string>
+    <string name="fuel_glp">GLP</string>
+    <string name="settings_obd">Adaptador OBD-II</string>
+    <string name="settings_obd_none">Ninguno (empareja tu ELM327 en Ajustes de Bluetooth)</string>
+    <string name="settings_obd_choose">Elegir adaptador</string>
+    <string name="settings_obd_no_paired">No hay dispositivos emparejados. Empareja el adaptador en los ajustes de Bluetooth del móvil (PIN habitual: 1234 o 0000).</string>
+    <string name="settings_group_permissions">Permisos</string>
+    <string name="perm_grant">Conceder</string>
+    <string name="perm_granted">Concedido</string>
+    <string name="perm_location">Ubicación</string>
+    <string name="perm_location_reason">Velocímetro, límites, tiempo, gasolineras cercanas, viajes y dónde aparcaste.</string>
+    <string name="perm_bluetooth">Bluetooth</string>
+    <string name="perm_bluetooth_reason">Detectar el coche y conectar con el adaptador OBD-II.</string>
+    <string name="perm_notifications">Notificaciones</string>
+    <string name="perm_notifications_reason">Aviso para abrir CarDash al conectar el coche.</string>
+    <string name="perm_phone">Llamadas</string>
+    <string name="perm_phone_reason">Llamar a tus favoritos con un toque y contestar o colgar desde CarDash.</string>
+    <string name="perm_sms">SMS</string>
+    <string name="perm_sms_reason">Enviar tu hora de llegada con un toque.</string>
+    <string name="perm_calendar">Calendario</string>
+    <string name="perm_calendar_reason">Mostrar tu próximo evento con dirección y llevarte hasta él.</string>
+
+    <!-- Mensajes, llamadas, favoritos -->
+    <string name="ok">Vale</string>
+    <string name="tts_message">Mensaje de %1$s: %2$s</string>
+    <string name="tts_message_group">%1$s en %2$s: %3$s</string>
+    <string name="msg_read">Leer en voz alta</string>
+    <string name="msg_reply_voice">Responder por voz</string>
+    <string name="msg_quick_reply">Respuesta rápida</string>
+    <string name="msg_send">Enviar</string>
+    <string name="msg_confirm_to">Responder a %1$s:</string>
+    <string name="msg_sent">Respuesta enviada</string>
+    <string name="msg_failed">No se pudo enviar la respuesta</string>
+    <string name="call_incoming">Llamada entrante</string>
+    <string name="call_unknown">Número desconocido</string>
+    <string name="call_ongoing">En llamada</string>
+    <string name="call_answer">Contestar</string>
+    <string name="call_decline">Rechazar</string>
+    <string name="call_hang_up">Colgar</string>
+    <string name="call_no_permission">Concede el permiso de Llamadas (Coche → Ajustes) para contestar desde aquí.</string>
+    <string name="phone_favorites">Favoritos</string>
+    <string name="phone_dialer">Marcador</string>
+    <string name="phone_edit">Editar favoritos</string>
+    <string name="phone_add">Añadir favorito</string>
+    <string name="phone_remove">Quitar</string>
+    <string name="phone_empty">Añade hasta 6 contactos para llamarlos con un solo toque.</string>
+    <string name="eta_share">Compartir llegada</string>
+    <string name="eta_message">Voy de camino. Llegada estimada: %1$s</string>
+    <string name="eta_sent">Enviado a %1$s</string>
+
+    <!-- Conducción e Inicio -->
+    <string name="parking_title">Tu coche</string>
+    <string name="parking_distance">a %1$s</string>
+    <string name="parking_since">aparcado a las %1$s</string>
+    <string name="parking_walk">Ir andando al coche</string>
+    <string name="event_go">Llévame</string>
+    <string name="fuel_cheapest">%1$s · %2$s</string>
+    <string name="maint_itv">ITV</string>
+    <string name="maint_insurance">Seguro</string>
+    <string name="maint_oil">Cambio de aceite</string>
+    <string name="maint_service">Revisión</string>
+    <string name="maint_tires">Neumáticos</string>
+    <string name="maint_overdue">¡Vencido!</string>
+    <plurals name="maint_in_days">
+        <item quantity="one">Vence mañana</item>
+        <item quantity="many">Vence en %1$d días</item>
+        <item quantity="other">Vence en %1$d días</item>
+    </plurals>
+    <string name="maint_in_km">Faltan %1$d km</string>
+    <string name="spotify_search">Buscar por voz</string>
+    <string name="spotify_search_failed">No se pudo buscar. ¿Hay conexión?</string>
+    <string name="spotify_search_empty">Sin resultados.</string>
+    <string name="spotify_pin">Fijar en Inicio</string>
+    <string name="spotify_unpin">Quitar de Inicio</string>
+
+    <!-- Pestaña Coche -->
+    <string name="car_status">Estado</string>
+    <string name="car_maintenance">Manten.</string>
+    <string name="car_trips">Viajes</string>
+    <string name="car_fuel">Gasolina</string>
+    <string name="car_settings">Ajustes</string>
+    <string name="obd_not_configured">Elige tu adaptador OBD-II (ELM327) en Ajustes para ver los datos del motor.</string>
+    <string name="obd_disconnected">Adaptador OBD-II desconectado. Se conecta solo al conectar el coche.</string>
+    <string name="obd_connecting">Conectando con el adaptador…</string>
+    <string name="obd_connected">Conectado al coche</string>
+    <string name="obd_failed">No se pudo conectar. ¿Está el contacto puesto y el adaptador enchufado?</string>
+    <string name="obd_connect">Conectar</string>
+    <string name="obd_disconnect">Desconectar</string>
+    <string name="obd_read_codes">Leer averías</string>
+    <string name="obd_no_codes">Sin averías guardadas.</string>
+    <string name="obd_codes">Averías: %1$s</string>
+    <string name="obd_rpm">RPM</string>
+    <string name="obd_speed">Velocidad</string>
+    <string name="obd_coolant">Temp. motor</string>
+    <string name="obd_battery">Batería</string>
+    <string name="obd_fuel_level">Depósito</string>
+    <string name="obd_consumption">Consumo</string>
+    <string name="dtc_powertrain">motor</string>
+    <string name="dtc_chassis">chasis</string>
+    <string name="dtc_body">carrocería</string>
+    <string name="dtc_network">red</string>
+    <string name="maint_odometer">Cuentakilómetros</string>
+    <string name="maint_odometer_value">%1$,d km</string>
+    <string name="maint_odometer_none">Sin indicar (se suma solo con cada viaje una vez indicado)</string>
+    <string name="maint_not_set">Sin fecha</string>
+    <string name="maint_due_date">Fecha</string>
+    <string name="maint_due_km">Kilómetros (del cuentakilómetros)</string>
+    <string name="maint_clear">Quitar</string>
+    <string name="maint_hint">CarDash te avisa en Inicio 30 días o 1.000 km antes.</string>
+    <string name="trips_empty">Los viajes se guardan solos al conectar y desconectar el coche (elígelo en Ajustes).</string>
+    <string name="trips_month">Este mes: %1$s km</string>
+    <string name="trips_clear">Borrar viajes</string>
+    <string name="trips_duration">%1$d h %2$02d min</string>
+    <string name="fuel_nearby">Más baratas en 10 km</string>
+    <string name="fuel_needs_location">Concede la ubicación (Ajustes → Permisos) para ver gasolineras cercanas.</string>
+    <string name="fuel_none">No hay datos de gasolineras cerca. ¿Hay conexión?</string>
+</resources>
